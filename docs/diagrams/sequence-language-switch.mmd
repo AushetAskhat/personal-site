@@ -1,0 +1,19 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser
+  participant H as InfinityFree (Apache)
+  participant JS as main.js
+  V->>B: open https://aushetaskhat.nfy.fyi/
+  B->>H: GET /
+  H-->>B: index.html + assets/lang-redirect.js
+  B->>B: read localStorage "lang" or navigator.languages
+  B->>H: GET /ru/ (default) or /kk/ or /en/
+  H-->>B: ru/index.html (lang="ru", UTF-8) + style.css + main.js
+  V->>B: click "Проекты" in navigation
+  B->>B: scroll to #projects
+  V->>B: click "EN" in language switcher
+  B->>JS: click handler
+  JS->>JS: save "en" to localStorage, append #projects to link
+  B->>H: GET /en/#projects
+  H-->>B: en/index.html
+  B->>V: same section, English text

@@ -1,0 +1,59 @@
+classDiagram
+  direction LR
+  class ContentJSON {
+    <<content/kk.json, ru.json, en.json>>
+    +lang
+    +meta (title, description)
+    +ui, nav
+    +hero, education, subjects
+    +activities, projects, plans, contact
+  }
+  class BuildPy {
+    <<build.py>>
+    +LANGS = [kk, ru, en]
+    +BASE_URL
+    +render(t, all_t) html
+    +keys() structure check
+    +main()
+  }
+  class Template {
+    <<HTML template in render()>>
+    header + nav + language switcher
+    7 sections
+    footer
+  }
+  class StyleCSS {
+    <<src/style.css>>
+    theme variables
+    responsive breakpoints 900px, 420px
+    reduced-motion, print
+  }
+  class MainJS {
+    <<src/main.js>>
+    language switch keeps hash
+    mobile menu
+    reveal + scroll spy
+  }
+  class PublicFiles {
+    <<public/>>
+    index.html + lang-redirect.js
+    404.html
+    .htaccess (UTF-8, headers, HTTPS)
+  }
+  class Dist {
+    <<dist/ uploaded to htdocs>>
+    kk/ ru/ en/ index.html
+    assets/
+  }
+  class Tests {
+    <<tests/run_tests.py>>
+    19 Playwright checks
+    axe-core scan
+  }
+  ContentJSON --> BuildPy : read
+  BuildPy --> Template : fill
+  BuildPy --> Dist : write
+  StyleCSS --> Dist : copy
+  MainJS --> Dist : copy
+  PublicFiles --> Dist : copy
+  Tests ..> Dist : verify

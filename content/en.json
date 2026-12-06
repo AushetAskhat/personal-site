@@ -1,0 +1,259 @@
+{
+  "lang": "en",
+  "lang_name": "English",
+  "meta": {
+    "title": "Askhat Aushet — KBTU student, future ML engineer",
+    "description": "Personal website of Askhat Aushet: third-year Information Systems student at KBTU on the way to becoming a machine learning engineer."
+  },
+  "ui": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "lang_label": "Site language",
+    "to_top": "Back to top",
+    "open_github": "Open on GitHub",
+    "new_tab": "(opens in a new tab)",
+    "nav_toggle_close": "Close menu"
+  },
+  "nav": {
+    "about": "About",
+    "education": "Education",
+    "subjects": "Subjects",
+    "activities": "Sport & achievements",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "hi, I'm",
+    "name": "Askhat Aushet",
+    "role": "3rd-year student at KBTU · Information Systems · future ML engineer",
+    "intro": "I grew up in Uralsk, study at Kazakh-British Technical University and am working towards becoming a machine learning engineer. I like problems that need both thinking and steady practice — in code just as much as in the gym.",
+    "cta_projects": "See projects",
+    "cta_contact": "Get in touch",
+    "roles": [
+      "future ML engineer",
+      "KBTU student · Information Systems",
+      "Candidate Master of Sport in wrestling",
+      "ICPC competitor"
+    ],
+    "photo_alt": "Photo of Askhat Aushet",
+    "scroll": "Scroll down"
+  },
+  "education": {
+    "title": "Education",
+    "items": [
+      {
+        "period": "now · 3rd year",
+        "title": "Kazakh-British Technical University (KBTU)",
+        "text": "School of Information Technology and Engineering (SITE), Information Systems major. I am currently taking the Software Engineering course — this website was built as part of it."
+      },
+      {
+        "period": "before university",
+        "title": "School No. 33, Uralsk",
+        "text": "Graduated from school in Uralsk, where I started both olympiad mathematics and wrestling."
+      }
+    ]
+  },
+  "subjects": {
+    "title": "Completed subjects",
+    "lead": "KBTU courses I have completed and what I took away from them.",
+    "done": [
+      {
+        "name": "Algorithms and Data Structures",
+        "desc": "Complexity, sorting, trees and graphs — the foundation for competitive programming."
+      },
+      {
+        "name": "Databases",
+        "desc": "Relational schema design, SQL queries and normalization."
+      },
+      {
+        "name": "Object-Oriented Programming and Design",
+        "desc": "Classes, inheritance, design principles and patterns."
+      },
+      {
+        "name": "Web Development",
+        "desc": "Front end and back end; the CourseLibrary project (Angular + Django REST) grew out of this course."
+      },
+      {
+        "name": "Introduction to Machine Learning",
+        "desc": "First models: regression, classification and model evaluation."
+      },
+      {
+        "name": "Statistics",
+        "desc": "Distributions and hypothesis testing — the maths behind ML."
+      },
+      {
+        "name": "Computer Systems Architecture",
+        "desc": "How processors, memory and program execution work."
+      },
+      {
+        "name": "IT Infrastructure and Computer Networks",
+        "desc": "Network models, addressing and basic device configuration."
+      },
+      {
+        "name": "Professional Kazakh (C2)",
+        "desc": "Business and technical communication in Kazakh."
+      }
+    ],
+    "now_title": "Currently studying",
+    "now": [
+      "Machine Learning",
+      "Linear Algebra for Engineers",
+      "Software Development Tools",
+      "Cybersecurity Fundamentals",
+      "Fundamentals of Information Systems",
+      "Business Fundamentals for IS"
+    ]
+  },
+  "activities": {
+    "title": "Sport, hobbies and achievements",
+    "achievements_title": "Achievements",
+    "achievements": [
+      {
+        "badge": "CMS",
+        "text": "Candidate Master of Sport in wrestling; won regional and national-level competitions."
+      },
+      {
+        "badge": "ICPC",
+        "text": "Reached the quarterfinal stage (1/4) of the ICPC collegiate programming contest."
+      },
+      {
+        "badge": "Math",
+        "text": "Winner of a mathematics olympiad."
+      }
+    ],
+    "hobbies_title": "Hobbies",
+    "hobbies": [
+      {
+        "name": "Gym",
+        "text": "Regular strength training."
+      },
+      {
+        "name": "Boxing and wrestling",
+        "text": "Wrestling since school, boxing for fitness and discipline."
+      },
+      {
+        "name": "Movies",
+        "text": "I watch films and like to understand how they are made."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "lead": "The code is open on GitHub.",
+    "items": [
+      {
+        "name": "CourseLibrary",
+        "desc": "A catalog of programming courses — a KBTU team project. Angular front end, Django REST Framework API.",
+        "tech": [
+          "Angular",
+          "Django REST",
+          "Python"
+        ],
+        "url": "https://github.com/AushetAskhat/CourseLibrary"
+      },
+      {
+        "name": "Web",
+        "desc": "Coursework on web development in Python.",
+        "tech": [
+          "Python",
+          "Web"
+        ],
+        "url": "https://github.com/AushetAskhat/Web"
+      },
+      {
+        "name": "python_epam_course",
+        "desc": "Assignments from the EPAM Python course.",
+        "tech": [
+          "Python"
+        ],
+        "url": "https://github.com/AushetAskhat/python_epam_course"
+      },
+      {
+        "name": "This website",
+        "desc": "A three-language personal site built through a vibe-coding workflow for the Software Engineering course.",
+        "tech": [
+          "HTML",
+          "CSS",
+          "JavaScript"
+        ],
+        "url": "https://github.com/AushetAskhat/personal-site"
+      }
+    ],
+    "more": "All repositories on GitHub"
+  },
+  "plans": {
+    "title": "Plans",
+    "steps": [
+      {
+        "when": "now",
+        "text": "Go deeper into machine learning and linear algebra; strengthen Python and data skills."
+      },
+      {
+        "when": "before graduation",
+        "text": "Build 2–3 ML projects of my own with real data, training and evaluation; keep competing in ICPC."
+      },
+      {
+        "when": "next",
+        "text": "An internship and a first job as an ML engineer, building models that actually work in a product."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Email me with the form below or message me on Telegram. Code and projects are on GitHub.",
+    "privacy_title": "Privacy",
+    "privacy": "This site contains no phone number, address, grades, documents or other personal identifiers. It uses no cookies or analytics. The Telegram and GitHub links lead to external services with their own privacy policies. Only a contact e-mail address is published; the form stores nothing and sends nothing to a server.",
+    "privacy_form": "If you use the form, your name, e-mail and message are passed to Web3Forms, which forwards them to my inbox. The site itself stores nothing and uses no cookies or analytics.",
+    "email": "aushetaskhat@gmail.com"
+  },
+  "footer": "© 2026 Askhat Aushet. Built for the Software Engineering course at KBTU.",
+  "stats": [
+    {
+      "num": "3",
+      "label": "site languages"
+    },
+    {
+      "num": "CMS",
+      "label": "in wrestling"
+    },
+    {
+      "num": "1/4",
+      "label": "ICPC"
+    },
+    {
+      "num": "15",
+      "label": "KBTU courses"
+    }
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "Django REST",
+    "Angular",
+    "Machine Learning",
+    "Statistics",
+    "Algorithms",
+    "OOP",
+    "Git",
+    "Linux",
+    "Networks"
+  ],
+  "form": {
+    "title": "Send me an email",
+    "name": "Your name",
+    "name_ph": "e.g. Aigerim",
+    "subject": "Subject",
+    "subject_ph": "Internship offer",
+    "message": "Message",
+    "message_ph": "Hi Askhat! …",
+    "send": "Open email",
+    "note": "The form does not send data to a server: it opens your mail app with a ready email.",
+    "err_name": "Please enter your name (at least 2 characters).",
+    "err_message": "Please write a message (at least 10 characters).",
+    "ok": "Opening your mail app…",
+    "fallback": "Or write directly:",
+    "default_subject": "Message from the website"
+  },
+  "skills_label": "Skills and technologies"
+}

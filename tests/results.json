@@ -1,0 +1,156 @@
+[
+ {
+  "id": "TC-01",
+  "name": "Root URL redirects to browser language (default ru)",
+  "req": "FR-02",
+  "result": "PASS",
+  "evidence": "{\"kk-KZ\": \"kk\", \"en-US\": \"en\", \"ru-RU\": \"ru\", \"de-DE\": \"ru\"}"
+ },
+ {
+  "id": "TC-02",
+  "name": "Correct <html lang> and UTF-8 on every language page",
+  "req": "NFR-06",
+  "result": "PASS",
+  "evidence": "kk: lang=kk UTF-8, ru: lang=ru UTF-8, en: lang=en UTF-8"
+ },
+ {
+  "id": "TC-03",
+  "name": "Each language has its own translated title and description",
+  "req": "FR-03",
+  "result": "PASS",
+  "evidence": "Асхат Аушет — KBTU студенті, болашақ ML-инженер | Асхат Аушет — студент KBTU, будущий ML-инженер | Askhat Aushet — KBTU student, future ML engineer"
+ },
+ {
+  "id": "TC-04",
+  "name": "Language switcher present on every page, current language marked",
+  "req": "FR-02",
+  "result": "PASS",
+  "evidence": "kk: [['kk', 'true'], ['ru', None], ['en', None]]; ru: [['kk', None], ['ru', 'true'], ['en', None]]; en: [['kk', None], ['ru', None], ['en', 'true']]"
+ },
+ {
+  "id": "TC-05",
+  "name": "All in-page navigation links point to existing sections",
+  "req": "FR-01",
+  "result": "PASS",
+  "evidence": "broken: {'kk': [], 'ru': [], 'en': []}"
+ },
+ {
+  "id": "TC-06",
+  "name": "Kazakh-specific letters render on the kk page",
+  "req": "NFR-06",
+  "result": "PASS",
+  "evidence": "found: ІіғҚқңҮүҰұӘәө"
+ },
+ {
+  "id": "TC-07",
+  "name": "Heading structure: one h1 and a h2 per section",
+  "req": "NFR-03",
+  "result": "PASS",
+  "evidence": "kk: h1=1 h2=6, ru: h1=1 h2=6, en: h1=1 h2=6"
+ },
+ {
+  "id": "TC-08",
+  "name": "Switching language keeps the current section (#projects)",
+  "req": "FR-02",
+  "result": "PASS",
+  "evidence": "/en/#projects"
+ },
+ {
+  "id": "TC-09",
+  "name": "External links use HTTPS, open safely (noopener noreferrer), point to own profiles",
+  "req": "NFR-05",
+  "result": "PASS",
+  "evidence": "7 links: https://github.com/AushetAskhat, https://github.com/AushetAskhat/CourseLibrary, https://github.com/AushetAskhat/Web, https://github.com/AushetAskhat/personal-site, https://github.com/AushetAskhat/python_epam_course, https://t.me/a_aushet"
+ },
+ {
+  "id": "TC-10",
+  "name": "No horizontal scrolling from 320px to 1920px",
+  "req": "NFR-01",
+  "result": "PASS",
+  "evidence": "{\"320\": true, \"360\": true, \"390\": true, \"768\": true, \"1024\": true, \"1366\": true, \"1920\": true}"
+ },
+ {
+  "id": "TC-11",
+  "name": "Mobile menu opens, closes with Esc and after choosing a link",
+  "req": "FR-01, NFR-01",
+  "result": "PASS",
+  "evidence": "hidden at start=True, open aria-expanded=true, after Esc=false, after link=false"
+ },
+ {
+  "id": "TC-12",
+  "name": "First Tab focuses a visible 'Skip to content' link targeting #main",
+  "req": "NFR-03",
+  "result": "PASS",
+  "evidence": "['skip', '#main', '16px']"
+ },
+ {
+  "id": "TC-13",
+  "name": "axe-core WCAG 2 A/AA scan: no violations",
+  "req": "NFR-03",
+  "result": "PASS",
+  "evidence": "{\"kk\": [], \"ru\": [], \"en\": []}"
+ },
+ {
+  "id": "TC-14",
+  "name": "Unknown URL returns HTTP 404 with a three-language error page",
+  "req": "NFR-07",
+  "result": "PASS",
+  "evidence": "status=404, title=404 — Бет табылмады · Страница не найдена · Page not found"
+ },
+ {
+  "id": "TC-15",
+  "name": "No JavaScript/console errors (incl. CSP violations) on all pages",
+  "req": "NFR-07",
+  "result": "PASS",
+  "evidence": "errors: []"
+ },
+ {
+  "id": "TC-16",
+  "name": "Content readable with JavaScript disabled; root page offers language links",
+  "req": "NFR-07",
+  "result": "PASS",
+  "evidence": "reveal opacity=1, project visible=True, root links=3"
+ },
+ {
+  "id": "TC-17",
+  "name": "prefers-reduced-motion: content shown without animation",
+  "req": "NFR-03",
+  "result": "PASS",
+  "evidence": "opacity=1"
+ },
+ {
+  "id": "TC-18",
+  "name": "No private data (phone, birth date, email, grades) published; no cookies set",
+  "req": "NFR-04, FR-08",
+  "result": "PASS",
+  "evidence": "matches={}, cookies=0"
+ },
+ {
+  "id": "TC-19",
+  "name": "All local assets (CSS, JS, favicon) load with HTTP 200",
+  "req": "NFR-07",
+  "result": "PASS",
+  "evidence": "failed: []"
+ },
+ {
+  "id": "TC-20",
+  "name": "Required content (education, major, school, achievements, projects) and 7 sections in all languages",
+  "req": "FR-04..FR-07",
+  "result": "PASS",
+  "evidence": "missing={}"
+ },
+ {
+  "id": "TC-21",
+  "name": "Mail form: translated validation errors, then opens mailto: with prefilled email; no data sent to a server",
+  "req": "FR-12, NFR-04",
+  "result": "PASS",
+  "evidence": "{\"kk\": {\"invalid\": \"true\", \"err\": true, \"mailto\": \"mailto:aushetaskhat@gmail.com?subject=%D0%A1%D0%B0%D0%B9%D1%\", \"posts\": 0}, \"ru\": {\"invalid\": \"true\", \"err\": true, \"mailto\": \"mailto:aushetaskhat@gmail.com?subject=%D0%9F%D0%B8%D1%81%D1%\", \"posts\": 0}, \"en\": {\"invalid\": \"true\", \"err\": true, \"mailto\": \"mailto:aushetaskhat@gmail.com?subject=Message%20from%20the%2\", \"posts\": 0}}"
+ },
+ {
+  "id": "TC-22",
+  "name": "Profile photo (or initials fallback) present with translated text alternative",
+  "req": "FR-04, NFR-03",
+  "result": "PASS",
+  "evidence": "['DIV', 'Photo of Askhat Aushet']"
+ }
+]

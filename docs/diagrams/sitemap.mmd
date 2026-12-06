@@ -1,0 +1,18 @@
+flowchart TD
+  R["/ (index.html)<br/>language auto-detect"] --> KK["/kk/"]
+  R --> RU["/ru/"]
+  R --> EN["/en/"]
+  E404["/404.html<br/>3-language error page"]
+  subgraph PAGE["Each language page (identical structure)"]
+    A["#about — Home / intro"] --> B["#education — KBTU, School No. 33"]
+    B --> C["#subjects — completed & current"]
+    C --> D["#activities — sport, hobbies, achievements"]
+    D --> P["#projects — GitHub projects"]
+    P --> F["#plans — path to ML engineer"]
+    F --> G["#contact — Telegram, GitHub, privacy"]
+  end
+  KK --> PAGE
+  RU --> PAGE
+  EN --> PAGE
+  KK <-. "language switcher keeps #section" .-> RU
+  RU <-.-> EN
